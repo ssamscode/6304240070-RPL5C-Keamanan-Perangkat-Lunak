@@ -1,4 +1,4 @@
-# keamanan-perangkat-lunak-p1
+# keamanan-perangkat-lunak
 Nama             : SAMUEL HALOMOAN BATUBARA
 NIM              : 6304240070
 APLIKASI LATIHAN : OWASP Juice Shop 
